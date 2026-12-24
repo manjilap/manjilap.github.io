@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manjila Pandey</title>
+<meta name="description" content="Manjila Pandey, AI engineer working on EEG, signal processing and agentic AI. Maker of No Word For This, an instrument for Nepali music.">
+<meta property="og:title" content="Manjila Pandey">
+<meta property="og:description" content="AI engineer working on EEG, signal processing and agentic AI. Maker of No Word For This, an instrument for Nepali music.">
+<meta property="og:image" content="https://manjilap.github.io/share.jpg">
+<meta property="og:url" content="https://manjilap.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  @font-face { font-family: Rozha; src: url(no-word-for-this/fonts/rozha-one-latin-400.woff2); font-display: swap; }
+  @font-face { font-family: Mukta; src: url(no-word-for-this/fonts/mukta-latin-400.woff2); font-display: swap; }
+  @font-face { font-family: Mukta; font-weight: 600; src: url(no-word-for-this/fonts/mukta-latin-600.woff2); font-display: swap; }
+  :root { color-scheme: light dark; --bg: #fff; --ink: #16130f; --soft: #5a554e; --line: #d9d6d0; --warp: #c9c4ba; --focus: #2b3fae; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #15130f; --ink: #f1eee6; --soft: #b3ada2; --line: #3b372f; --warp: #4b463c; --focus: #9aa8ff; } }
+  * { box-sizing: border-box; margin: 0; min-width: 0; }
+  body { background: var(--bg); color: var(--ink); font: 18px/1.55 Mukta, system-ui, sans-serif; overflow-x: clip; }
+  .wrap { padding-inline: max(5vw, 20px); }
+  h1, h2, h3 { font-family: Rozha, Georgia, serif; font-weight: 400; line-height: 1.08; text-wrap: balance; }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+
+  /* Name */
+  header { display: grid; grid-template-columns: auto minmax(0, 33rem); justify-content: space-between; align-items: end; gap: 18px 6vw; padding-top: clamp(28px, 4vw, 56px); }
+  h1 { font-size: clamp(40px, 5.6vw, 88px); white-space: nowrap; }
+  .lede { font-size: 19px; line-height: 1.5; }
+  nav { display: flex; flex-wrap: wrap; gap: 0 24px; margin-top: 8px; font-weight: 600; }
+  nav a { padding: 8px 0; }
+
+  /* A piece: the sound as a line, hanging into the cloth it weaves */
+  .piece { display: block; text-decoration: none; margin-top: clamp(8px, 1.5vw, 20px); }
+  .piece canvas { display: block; width: 100%; }
+  .line { height: clamp(84px, 9vw, 140px); }
+  .cloth { background: #efece4; height: 30vw; }
+  .cap { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px 40px; align-items: center; padding-block: 24px; }
+  .cap h2 { font-size: clamp(30px, 3.6vw, 48px); }
+  .cap p { max-width: 54ch; line-height: 1.45; }
+  .go { background: var(--ink); color: var(--bg); font-weight: 600; padding: 12px 26px; white-space: nowrap; }
+  .piece:hover .go, .piece:focus-visible .go { background: #c4122f; color: #fff; }
+
+  /* Record */
+  section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: 20px 5vw; padding-block: clamp(30px, 4vw, 52px); }
+  section::before { content: ""; grid-column: 1 / -1; border-top: 1.5px solid var(--ink); margin-bottom: 8px; }
+  section > h2 { font-size: clamp(26px, 2.6vw, 34px); }
+  .list { display: grid; gap: 30px; }
+  h3 { font: 600 20px/1.35 Mukta, system-ui, sans-serif; }
+  .meta { color: var(--soft); }
+  .list p { max-width: 66ch; }
+  .list h3 + p:not(.meta), .meta + p { margin-top: 4px; }
+  footer { padding-block: 24px 48px; color: var(--soft); }
+
+  @media (max-width: 820px) {
+    header, section { grid-template-columns: minmax(0, 1fr); }
+    .cap { grid-template-columns: minmax(0, 1fr); justify-items: start; }
+    .go { margin-top: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <h1>Manjila Pandey</h1>
+  <div>
+    <p class="lede">I build machine learning systems for physiological and environmental signals: EEG state classification, sensor data pipelines, and agentic AI. Electronics engineer from Pulchowk Campus, Nepal.</p>
+    <nav aria-label="Links">
+      <a href="mailto:manjilapandey2026@gmail.com">Email</a>
+      <a href="https://github.com/manjilap">GitHub</a>
+      <a href="https://www.linkedin.com/in/manjila-pandey/">LinkedIn</a>
+      <!-- To show these two, fix the address, upload cv.pdf next to this file, and move the lines out of this comment.
+      <a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a>
+      <a href="cv.pdf">CV</a>
+      -->
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== PIECES. For the next one, copy the short example below this block and put the newest piece first. ===== -->
+<a class="piece" href="no-word-for-this/">
+  <canvas class="line" aria-hidden="true"></canvas>
+  <canvas class="cloth" role="img" aria-label="A striped cloth in red, orange, green and blue, woven from music."></canvas>
+  <div class="cap wrap">
+    <h2>No Word For This</h2>
+    <p>An instrument for Nepali music, played inside an AI that has no word for it. The line is the sound. The cloth is what the AI hears in it.</p>
+    <span class="go">Play it</span>
+  </div>
+</a>
+<!-- NEXT PIECE: put its page in its own folder, add a wide picture, then use this:
+<a class="piece" href="FOLDER-NAME/">
+  <img src="FOLDER-NAME/picture.png" alt="WHAT THE PICTURE SHOWS" style="display:block;width:100%">
+  <div class="cap wrap"><h2>TITLE</h2><p>ONE SENTENCE.</p><span class="go">Open it</span></div>
+</a>
+-->
+
+<section class="wrap">
+  <h2>Experience</h2>
+  <div class="list">
+    <div>
+      <h3><a href="https://ibriz.ai/">iBriZ AI</a></h3>
+      <p class="meta">AI Intern, 2026</p>
+      <p>Adapted the LaBraM EEG foundation model to a 4-channel Muse headset to classify concentration, neutral, and stress states. Built the device’s signal-processing pipeline.</p>
+    </div>
+    <div>
+      <h3><a href="https://vayudrishti.com/">Vayudrishti</a></h3>
+      <p class="meta">Co-founder and Technical Lead, 2025</p>
+      <p>Fused ground-sensor streams with satellite observations to train air-quality prediction models. Calibrated low-cost PM sensors. Hult Prize global semi-finalist (top 22 of 15,000+ teams).</p>
+    </div>
+    <div>
+      <h3>Huawei Seeds for the Future</h3>
+      <p class="meta">Representative from Nepal, 2025</p>
+      <p>Selected as 1 of 5 from 650+ applicants for ICT training in Shenzhen.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Publications</h2>
+  <div class="list">
+    <div>
+      <h3><a href="https://ceur-ws.org/Vol-4192/QuaLLM_KG-paper5.pdf">Agentic AI, Context Engineering and Knowledge Graphs: Current Approaches, Challenges and Opportunities</a></h3>
+      <p>N. Karki*, <strong>M. Pandey*</strong>, S. Tiwari, N. Mihindukulasooriya, S. Groppe, D. Dobriy</p>
+      <p class="meta">EDBT/ICDT 2026 Workshops (QuaLLM-KG). *Equal contribution</p>
+    </div>
+    <div>
+      <h3><a href="https://essopenarchive.org/doi/full/10.22541/essoar.174861017.73505926/v1">Decadal and Seasonal Variability of Aerosol Types and Meteorological Parameters in the Central Himalayas (2014–2024)</a></h3>
+      <p>S. Panday, <strong>M. Pandey</strong>, S. Pandey, B. Thapa</p>
+      <p class="meta">Preprint</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Engineering projects</h2>
+  <div class="list">
+    <div>
+      <h3><a href="https://github.com/manjilap/Active-Noise-Cancellation-Using-PPO">Active noise control with reinforcement learning</a></h3>
+      <p>PPO controller for multi-speaker noise cancellation. 19.3 dB average reduction, 9.4 dB better than the GA-TAP baseline.</p>
+    </div>
+    <div>
+      <h3><a href="https://github.com/fuseai-fellowship/Agentic-AI-Travel-Assistant">Agentic travel assistant</a></h3>
+      <p>LangGraph orchestration of parallel agents (flights, hotels, weather, activities) with shared state to build full itineraries.</p>
+    </div>
+    <div>
+      <h3><a href="https://github.com/NibidaGhimire/ApplyWise">ApplyWise</a></h3>
+      <p>RAG-based grant matching that scores a CV against grant criteria (0–100) with explainable feedback.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Recognition</h2>
+  <div class="list">
+    <div>
+      <h3>Women@Dior mentee, Dior and UNESCO</h3>
+      <p>2026. Top 2.5% of 12,000+ applicants.</p>
+    </div>
+    <div>
+      <h3>Hult Prize, Nepal national winner</h3>
+      <p>2025. Global semi-finalist in London. Featured in a <a href="https://www.unesco.org/en/articles/young-nepali-innovators-are-changing-technology-save-nepals-languages">UNESCO article</a>.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">B.E. Electronics, Communication and Information Engineering, Pulchowk Campus.</footer>
+
+<script type="module">
+import { Cloth } from './no-word-for-this/cloth.js';
+// Five passes of the tune from the piece: 144 columns each, 8 sound levels and 4 instrument readings per column.
+const raw = Uint8Array.from(atob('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FhnO4b56aX0AAADpDgDD8chzRkAAAACbAAC66pZOKgsAAACiAAC05LFKBwAAAADKAAq9/6dGKksAAADnAAAAwVAAAAAAAADfAAARnVQCDAAAAAC6voBBpIAIMjwAAACyeDon0JEeXGMAAAC2UxlZ6rgmNy4AAACMHA5t8NIoOwcAAACtTUXM1vpkWk8AAADcMRV166kkAAAAAADkCwCi4aUdAAAAAAChAACZ4rcgAAAAAADgAACO1sQJAAAAAADpAAC03JwAAAAAAADdAACx5IUAAAAAAADXAACqqbIXIjsAAADZNQCl7sMrZJ4AAACvBQCx/+8kNFIAAACwAgCQ/usiOjoAAADBAACg9+ofKigAAAD3AACx9vIkGwAAAAD7AADH8/U8AwAAAADjAADL8NEtAAAAAADpAADH8642AAAAAADoAADN9+c8AAAAAADoAADS/+FJCAAAAAD8AADR/6hHCAkAAAD3AADz/91VGycAAADiAADi/+RaKRQAAADvAADQ//1mTkwAAADmAADE//hnWnEAAADuAC5wxIxEKEYAAADtAIq8+rduSi0AAADqBnnT/8lUNwAAAACSAGrV//BNFwAAAACRAF/n/8QxAAAAAADEAGfo/6QCAAAAAADKAFLD6YgAAAAAAADUAEad95UAAAAAAADWGyLO98oAAAAAAADfKUPD44EnAAAAAADnRkZn16AjHzcAAADaSTeC0JxAL2YAAAC8MSmp5sEgHDcAAACGNhmx15sVJC0AAACpR3aj7rNZVYkAAADSSkjL875TR4MAAACbMlTH9rAiH2wAAACbIkyR/6EVAAAAAACoGjid/5UeAAAAAAC9AE+n/5AjAAAAAAD/AES5/6M1ABgAAAD/Hx52/6kTAAAAAAD4AD5z45UAAAAAAADcBBp1124FACwAAAD7HAiHy1AAAzIAAAbdsE53wlQAIjcAAADCbThuz2EFAWIAAACmMQGq4HUAAAAAAACqMQ2K3oMWD2gAAAC6Myyi670BAAAAABHwCi6w/6QAAAAAAAC+RQCm5aYhBzYAAADdXniO9LJEQn8AAAT2CjHJ2rU1LmUAAACiOyl+zp86MEkAAAC0Iza99NZpWYEAAAC3EEy5781ZOFoAAADMc0ah0/9XX4kAAADFfKEq6vYzVFAAAADPQl9e99o2JycAAACpPBdp7chNLQAAAACgAjeO/r8jHgAAAADgIzp+/OwiEgAAAADYAA+09ucoGwAAAADvEBnX8+g9AAAAAADqDgDn8scfAAAAAADvTTy32qI6PVsAAADsAB++2W0OF3sAAADjLaCE24ouCkMAAACdJpqilwMAABQAAAClLLq8uJElTYAAAACQTXuC7K8nO10KABJQBYyZ8ZwVIUsAAABbHonA3aceJSIAAACHKH7I+sgVChAAAACUIlPo9Oo1T1wAAAC1MIvRuaEtQ3wAAAC+AHrmyLkWG1QAAACSEoHO2K8pBTAAAACUAIKe6LMoAAAAAAC1AFi//84fAAAAAADOAFpy/5YEABsAAADeAFB6/qgAAAAAAAD1Ejmh+K4AAAAAAADIADen7rIAAAAAAADhADSj86UAAAAAAAzxFTuu4bwAAAAAABbeESy17sgAAAAAAAztABi+/K0AAAAAABjeAAzH/7EAAAAAAAvlABHQ9qgAAAAAAAf7AADF/tEAChUAAAP/KV1aymwAAAAAABL1cXdTtjkAAC0AAAC+hMPc0HlQSGoAAACPO6vP7ZVGQV4AAABNOaOg35IkRRMAAAB5NJ7M+qMjJgAAAACwSZfy+7wwL2gAAATETHPO/780ICIAAArEJUS7/6svAAAAAACrHiVe/7cSAAAAAADJGiTW/8oDAAAAAADMDzns/84WAAAAAAfgADr7/5gAAAAAAADvJC7W26QPBisAAAfgGmXI2KwDAAAAAADJADXH340AAAAAAAC2AB3Q464AAAAAABHgAAbT5KkAAAAAACfcAB++7LcAAAAAACPlAAfQ/7IAAAAAABTiS7EABLrg7f3/LQAAH5YAB7vJ4+3/KAAADUQAAMrJ7fP/MwAADX8AEbLK5PH/IAAAAB0ABLbG6+3/LQAAABQAALC43eP/JgAASCUAAABmlKT/FwAAAgAAAABkjaX/AAAAAAAAAAVipp7/AAAAAAAAAAxxsKr/AAAAAAAAACaJvsL/AAAARjRIU3G57fr/BQAAYFwNNU277P3/HAAAACUgEVXJ6P//LAAAABsPHnLM5///FwAAAAMHAX3f6v3/JQAAABsAAJLN9v3/HwAAcGEcAH/a4e3/KQAAf0yDE4jX6P7/JAAANj5BA5/h5f//CwAAOksdAKPm8vP/BwAAVkwMArbh+Pf/LAAAGDMjEqLe9Pj/OAAAMEwlBafx+P//PgAAFwAACLzp/v//JAAAETYfAK3e//D/MwAACUkWBZzg9f//QQAAAhIaAJr67///MwAADTEcAKfs8O//MwAAUCFzGHnE3+//MgAAbVIAJz6tz9b/GwAAAGoJA3DA0PD/CQAAAE8WAKC+5/P/BgAAAG4qAHHN5PT/HwAAADcdAJ3T3+z/NQAAU3B+cdG+2OP/OgAAKzaLgJaw5f7/LQAAPjd/eL/O4///AgAAGEQ3SYfK6f//LQAABEAQNo/I9PD/LgAAEGAeNarB+vv/KwAAvrZQbsfP8/j/LgAA2AAAAAA8bF//JAAADAAAAABQRET/AAAAFgAAAABJVlP/AAAAHAkAAA5ufWz/AAAATiEAADyMrr3/AAAAWRYAAG2ywMf/AAAAPisAAIuyvdT/BwAAGx8AAIOrv9v/EgAAADAAAJzH2eb/EAAAAFAAGaLI4ev/IQAAAD0AKaza2en/JAAAWXY8M7K+2ef/IAAA/2UABCqqzdH/JQAAywMAACSvxM3/AAAAaxcAAVq+zdz/AAAAYjEHGXbK0dT/DQAAVUcOF2/I1s3/GgAASU8ADGjL0O3/IQAAOksAD43S0tn/GAAAbT8AJJDI4eD/GQAAXTAAG5rM3+X/GwAAHz4AHoLJ5OL/HAAAGWMAFIjJ4Of/KAAAcHgABnfQ39//JQAA/moaAEOl0sL/FwAAe2UiAHm62uf/BwAAa1wUG4i95+b/AAAAOkAFJofJ3+T/GAAAKG0kLpvQz+X/DQAAAFUGG5LS7OH/HwAATG4SKp608+3/BgAAKGUgI6fP6/P/FwAASG8mHK3K9///IAAATF8zMKrW6///LgAAVn0EIafR6fb/KAAAaZYbPqLa6fb/LAAA/48AF1S52sv/FQAAy3JlKmvV4ur/AAAAiXtaMG7i+O3/AAAAHl5EPpvQ9ef/EAAAG2qHLpPa8fT/HQAAEpJmTLLd7Pj/GwAAaHhULLvr7///EAAAVSkWI77h9fz/FgAAAGs/PsDb8f//JAAAAFYDRank9fr/HQAAMFkYRnXd9f//JwAAT0cla3mw2d//LAAA2G90F0ma0NL/CQAAUUkAJXDJ4+r/AAAAOzNHHYu76O3/AAAAMExAJXfF5fL/AQAAMlEABXHV8N//EAAAOVcAEZnU8u//CAAAYG4AAF639Pz/BwAAHV0ADYG77vP/DQAAL2UAGpfE+ff/KgAAIlQzFHjK7/v/FAAAV1YmAI7f7vz/IwAAarJ7YXC47NH/KQAA/1opA1K57sT/FQAAnEgaDnbI+97/AAAAdHJfKnzJ+NL/AAAASls7PWTX69n/HAAAZFQqHWje59n/GwAAQmU1F3fM7+H/FQAANnJFGojc7OP/EAAAQ1RDFYfU9uL/GAAAbVoaIpPY8/L/JAAAdYwkMqfS5fX/HgAAXYsAHInN8u7/JwAAan4AGJLX7PL/FwAAZ3sAKpfc7O3/FgAAZ4IAQJvV5/f/JwAATl0hJKPX5fj/LAAAZWULOa7d7Pz/LwAAKWEYMrbe6///PQAAJVEXALTd7f//TgAAIncMG73e8///SgAAAGgXGKnW/P//SQAAOUkGKqTP+P//TwAAQFwCDK3e+P//RAAAYUcZB5vy/f//RQAAQjlLK3C+2eP/VQAAk6p+JXiz4d3/NQAATl0xBGO82N//BwAASH9eAHrD6PD/BwAAWoVlAXvU5ej/DgAAWIVwAJvQ5uj/KgAAc4JsEo7S7O3/LwAAPWwTJJ3m++7/KQAAMzUEFqjn9fb/MwAAS2sMALrk7vn/PgAAakIAAL7x4/r/QwAAKnQAAtHo7/X/SQAARmMCHdzY7f//QAAA/Z8AADyIydf/PQAAgopXAIPa3On/GAAAcI9vAMDP6+z/AAAAfJJgAMLB5vf/JwAAP3xFEbHf7///NwAAXJFbALTv7f//PQAA'), c => c.charCodeAt(0)), L = 144, B = raw.length / 12 / L, ONSETS = [0, 12, 18, 30, 36, 54, 66, 72, 84, 90, 102, 108, 126];
+const cell = (b, i) => { const o = (b * L + i) * 12; return [Array.from(raw.subarray(o, o + 8), v => v / 255), Array.from(raw.subarray(o + 8, o + 12), v => v / 255 * 1.6)]; };
+const line = document.querySelector('.line'), canvas = document.querySelector('.cloth'), cloth = new Cloth(canvas, L, ONSETS), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let at = still ? L : 0;                                                    // columns woven so far in the last band
+const fit = () => { const cw = document.documentElement.clientWidth / L, d = devicePixelRatio || 1; canvas.style.height = Math.ceil((B * 22 + 3.2) * Math.max(2 * d, cw * d * .4) / d) + 'px'; };
+function wave() {                                                          // height of the line = loudness of the music in the last band
+  const d = devicePixelRatio || 1, W = line.width = Math.round(line.clientWidth * d), H = line.height = Math.round(line.clientHeight * d), x = line.getContext('2d'), css = getComputedStyle(document.documentElement), cw = W / L, mid = H * .5;
+  const y = k => { const i = Math.min(L - 1, k >> 1), v = cell(B - 1, i)[0], e = v.reduce((a, b) => a + b) / 8; return mid + (k % 2 ? 1 : -1) * Math.max(.015, e ** 1.5) * H * .5 * (.55 + .45 * Math.abs(Math.sin(k * 2.4))); };
+  x.fillStyle = css.getPropertyValue('--warp'); for (let i = 0; i < L; i++) { const px = Math.round(i * cw); x.fillRect(px, y(2 * i), Math.max(1, cw * .12), H); }
+  x.lineWidth = Math.max(1.5, 1.6 * d); x.lineJoin = 'round'; x.strokeStyle = css.getPropertyValue('--ink'); x.beginPath(); for (let k = 0; k <= 2 * at; k++) x.lineTo(k * cw / 2, y(k)); x.stroke();
+  if (at < L) { x.strokeStyle = css.getPropertyValue('--warp'); x.beginPath(); for (let k = 2 * at; k <= 2 * L; k++) x.lineTo(k * cw / 2, y(k)); x.stroke(); }
+}
+for (let b = 0; b < B; b++) { cloth.bands[b] = []; for (let i = 0; i < (b < B - 1 ? L : at); i++) cloth.bands[b][i] = cell(b, i); }
+fit(); cloth.draw(); wave();
+new ResizeObserver(() => { fit(); wave(); }).observe(line);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', wave);
+if (!still) { const t0 = performance.now(); requestAnimationFrame(function step(t) { const to = Math.min(L, Math.floor((t - t0) / 40)); if (to > at) { for (; at < to; at++) cloth.add(at, ...cell(B - 1, at)); wave(); } if (at < L) requestAnimationFrame(step); else cloth.draw(); }); }   // the last band is woven at the speed of the music, once
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>No Word For This</title>
+<meta name="description" content="A music AI has no word for the madal. This one was taught by ear. Play it, and it weaves a cloth.">
+<meta property="og:title" content="No Word For This">
+<meta property="og:description" content="A music AI has no word for the madal. This one was taught by ear. Play it, and it weaves a cloth.">
+<meta property="og:image" content="https://manjilap.github.io/no-word-for-this/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="band">
+  <p class="by"><a href="../">Manjila Pandey</a></p>
+  <h1>No Word For This</h1>
+  <p class="lead">Type “sitar” into this music AI and it plays a sitar. Type “madal”, the drum of Nepal’s hills, and what comes back is closer to accordion and brass band. It has no word for it. So here it was taught by ear.</p>
+</header>
+<section id="loom" aria-label="Instrument">
+  <canvas id="cloth" role="img" aria-label="A cloth woven by the music. Each band is one pass of the tune, and thread colour shows which instrument can be heard in it."></canvas>
+  <div class="band panel">
+    <div class="bar"><button id="play" class="main">Play</button><button id="plain">Hold for the plain tune</button><button id="cut">New cloth</button><button id="live">Run it live</button><p id="note" role="status">Press Play, then pull a thread. The written tune stays the same; the band playing it changes.</p></div>
+    <div id="threads"></div>
+    <form id="name"><label for="word">What would you call this sound?</label><input id="word" maxlength="28" autocomplete="off"><button>Save the cloth</button></form>
+  </div>
+</section>
+<section class="band read">
+  <h2>How to read the cloth</h2>
+  <div class="cols"><p><b>Each band is one pass of the tune,</b> just under six seconds, left to right. Look straight down the cloth and you see the same note played again and again. The small teeth between bands mark where each written note starts.</p>
+  <p><b>The shape is the sound.</b> Low notes sit along the middle of a band and high ones spread to its edges, so a drum stroke makes a spike and a held pipe makes a long bar.</p>
+  <p><b>The colour is what the model hears.</b> It is measured in the music already played, not taken from your hand. Pull a thread and the colour arrives late, because the sound has to change first.</p></div>
+</section>
+<section class="names"><div class="band">
+  <h2>What comes out when you type its name</h2>
+  <p class="sub">The same tune, with one word as the request. The answer beside it is the closest match, out of 60 musical descriptions, for eight takes of each word. Software made the match. Listen and disagree.</p>
+  <ul id="words"></ul>
+  <p class="sub">A long description in English can help. For the sahanai, one worked about as well as teaching by ear did. The name its players use did not.</p>
+</div></section>
+<section class="band">
+  <h2>Taught by ear</h2>
+  <p class="sub">The model listened to recordings of four instruments. While it listens, its inner state is a long list of numbers. Average that list over every recording of the madal, subtract the average for everything else, and what remains is an arrow: 1,024 numbers that point toward “madal”. Pulling a thread adds that arrow while the tune plays. No recording is stored in this page or played by it.</p>
+  <div id="who"></div>
+</section>
+<section class="test"><div class="band">
+  <h2>Did it learn the right thing?</h2>
+  <p class="sub">Some recordings were kept back, and the pass rule was set before looking. Each row pulls one thread, twelve times. Each column is the average of the kept-back recordings of one instrument. A separate listening model measured how far the music moved toward it. A thread should be strongest in its own column.</p>
+  <div id="matrix"></div>
+  <p id="verdict" class="sub"></p>
+</div></section>
+<section class="band read">
+  <h2>What it can’t do</h2>
+  <div class="cols"><p><b>The tune slips.</b> <span id="slip"></span> Below halfway, it holds better.</p>
+  <p><b>It is one band, one sahanai player, three drummers and a few minutes of sarangi.</b> These threads lead toward those players, not toward all Nepali music. A fifth thread, for village dances with singing, failed the test and was left out.</p>
+  <p><b>Software did the judging.</b> The people whose music this is have not yet said whether it sounds like them. Their answer matters more than the numbers above.</p></div>
+</section>
+<footer class="band">
+  <h2>Credits</h2>
+  <p>Naumati baja, sahanai and madal recordings are from <a href="https://hdl.handle.net/10125/112600">Music and Dances from Central Nepal: The Works of Subi Shah</a>, edited by Anna Stirr, University of Hawaiʻi ScholarSpace, used with permission. Recordings © Lochan Rijal Productions.</p>
+  <p>Sarangi: Balaram Gandarbha, recorded by Krish Dulal (<a href="https://commons.wikimedia.org/wiki/File:Sarangi_Music_by_Balaram_Gandarbha.ogg">1</a>, <a href="https://commons.wikimedia.org/wiki/File:Song_by_Balaram_Gandarbha.ogg">2</a>, CC BY-SA 3.0). Tested on <a href="https://commons.wikimedia.org/wiki/File:Gaine_playing_Sarangi_at_Kalimpong.webm">a recording from Kalimpong</a> by Bhattaraibinod3 (CC BY-SA 4.0).</p>
+  <p>Music model: Magenta RealTime 2 small, Google (CC BY 4.0). Converted here to run in a browser. The tune was written for this piece. Everything you hear is generated. Type: Rozha One and Mukta (SIL OFL).</p>
+</footer>
+<script type="module" src="app.js"></script></body></html>
