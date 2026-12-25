@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>चिना: The Sky You Were Born Under</title>
+<meta name="description" content="A painted birth scroll that draws the real sky of your birth, and every loop the planets have made since. No fortune is told.">
+<meta property="og:title" content="चिना: The Sky You Were Born Under"><meta property="og:description" content="A painted birth scroll that draws the real sky of your birth, and every loop the planets have made since."><meta property="og:image" content="https://manjilap.github.io/cheena/share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#5c0f14">
+<link rel="stylesheet" href="style.css"></head><body>
+<main id="scroll">
+<section class="top"><p><a href="../">Manjila Pandey</a></p><h1><span lang="ne">चिना</span><small>The Sky You Were Born Under</small></h1>
+<p class="in">When a child is born in Nepal, many families have a <i>chinā</i> made: the sky of that minute, written and painted on paper. This one paints the sky, and then keeps painting, up to today.</p></section>
+<section class="wheel"><div class="box"><canvas id="roads"></canvas><canvas id="beads" role="img" aria-label="A round painting. In the middle, on dark blue, the looping roads the planets have walked as seen from the Earth since the birth. Around it the twelve rashi and the twenty-seven nakshatra."></canvas></div>
+<p id="count" aria-live="off"></p>
+<form id="ask"><label>Born on<input id="d" type="date" min="1920-01-01" value="1986-01-01" required></label><label>at<input id="t" type="time" value="00:15" required></label><label>in<select id="p"></select></label><button id="go">Paint this sky</button><button id="nowborn" type="button">A child born this minute</button></form>
+<p class="safe" id="safe">Your birthday stays on this page. It is not sent or saved anywhere.</p></section>
+
+<section class="say"><p id="ne" lang="ne"></p><p id="en"></p></section>
+
+<section class="two"><canvas id="dia" role="img" aria-label="The diamond of twelve houses, with the nine graha where they stood."></canvas><div><h2>Where the nine stood</h2><p>The top diamond is the part of the sky that was rising in the east. The others follow round to the left.</p><table id="nine"><tbody></tbody></table></div></section>
+
+<section class="flowers"><h2>What each of them has drawn since</h2><p>Seen from the Earth, a planet does not go round in a circle. It slows, stops, walks backwards and turns again. The paint is thickest where it stood nearly still.</p><div id="seven"></div></section>
+
+<section class="cloth"><h2>Years that will not line up</h2><p id="lens"></p><canvas id="years" role="img" aria-label="Each row is one year of this life, cut into twelve months of 29 to 32 days."></canvas><p class="legend"><span style="--c:#14234f">29 days</span><span style="--c:#1c7a53">30 days</span><span style="--c:#f9dc8c">31 days</span><span style="--c:#c4261d">32 days</span></p></section>
+
+<section class="three"><h2>You have three birthdays</h2><div id="three"></div><p>The moon’s birthday is the one many families keep. It can fall weeks away from the date in a passport.</p></section>
+
+<section class="blank"><h2>What will happen to you</h2><p>Here a <i>jyotishi</i> would write it down. I have left the paper empty. It is yours: draw on it.</p><div class="paper"><canvas id="own" aria-label="Empty paper. Draw with a finger or the mouse."></canvas></div><p class="do"><button id="save">Save the scroll as a picture</button><button id="wipe">Clean paper</button></p></section>
+
+<section class="how"><h2>What is real here</h2><dl>
+<div><dt>The sky</dt><dd>Positions are calculated in your browser. I tested them against an astronomy library at 400 random moments between 1920 and 2033, and no planet was off by more than a fifth of a degree. Distances from the centre are squeezed so that Saturn fits on the same paper as Venus. Rahu and Ketu are not planets but the two points where the moon’s path crosses the sun’s.</dd></div>
+<div><dt>The signs</dt><dd>They are counted from the stars (Lahiri), as a jyotishi in Nepal would, so they differ from the ones in a Western newspaper. The minute of birth matters: the rising sign changes about every two hours.</dd></div>
+<div><dt>The calendar</dt><dd>Month lengths come from a table that programmers share. I compared two such tables and they disagree about twelve of the 125 years, most of them still to come.</dd></div>
+<div><dt>The birthday by the moon</dt><dd>It is worked out from the moon at sunrise in Kathmandu and can be a day off your family’s patro.</dd></div>
+<div><dt>The first child</dt><dd>The scroll opens on 12:15 at night, 1 January 1986. It was the first minute of <a href="../pandhra-minet/">Nepal’s own time</a>. Nobody in particular is meant.</dd></div>
+<div><dt>The painting</dt><dd>Old <a href="https://wovensouls.org/2017/02/26/the-art-in-future-foretold-antique-horoscope/">painted scrolls</a> begin with figures of the gods of the nine graha. I have not drawn gods. The lotus, the borders and the colours are my own, after paintings of the Kathmandu Valley. And nothing here tells the future.</dd></div>
+</dl></section>
+</main>
+<footer><p>Made by Manjila Pandey, 2026. Planets: <a href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">approximate elements from JPL</a>. Months: <a href="https://github.com/remotemerge/nepali-date-converter">nepali-date-converter</a> (MIT). Typeface: Tiro Devanagari Sanskrit by Tiro Typeworks, under the Open Font License. Written with help from Claude.</p><p><a href="../">More work</a></p></footer>
+<script type="module" src="app.js"></script></body></html>

@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>चङ्गा चेट: Kites of Every Dashain</title>
+<meta name="description" content="Lie down in a Kathmandu courtyard and fly a fighting kite in the wind of any Dashain since 1940.">
+<meta property="og:title" content="चङ्गा चेट: Kites of Every Dashain"><meta property="og:description" content="Lie down in a Kathmandu courtyard and fly a fighting kite in the wind of any Dashain since 1940."><meta property="og:image" content="https://manjilap.github.io/changa-chet/share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0a4bc0">
+<link rel="stylesheet" href="style.css"></head><body>
+<main>
+<section id="fly"><canvas id="air" tabindex="0" role="application" aria-label="Kites over a courtyard, seen from the ground. Hold the mouse button, a finger or the space bar to pull the line; let go and the kite turns."></canvas>
+  <header><a href="../">Manjila Pandey</a><h1><span lang="ne">चङ्गा चेट</span><small>Kites of Every Dashain</small></h1></header>
+  <p id="shout" lang="ne" aria-hidden="true">चेट!</p>
+  <div class="foot"><div><h2 id="when"></h2><p id="what"></p></div><div class="ask"><p id="help"><b>Hold</b> to pull: the kite goes where its nose points. <b>Let go</b> and it turns. Cross another line and pull in short strokes to cut it. Hold too long and yours wears through.</p><label><span>Dashain of</span><input id="year" type="range" min="1940" max="2026" step="1" value="2026"><output id="yo">2026</output></label><p class="do"><button id="new">New kite</button><button id="snd" aria-pressed="false">Sound on</button><span id="score" aria-live="polite"></span></p></div></div>
+</section>
+
+<section class="lead"><p>Before Dashain the monsoon ends, the wind turns west, and Kathmandu goes up on its roofs. Lines are coated with glass. When one cuts another, a kite is nobody’s, and every child in the lane runs after it.</p></section>
+
+<section class="gone"><div class="head"><h2>Where the cut kites went</h2><p>One kite for each of the ten days of every Dashain since 1940, cut loose over Kathmandu at three in the afternoon and carried by that day’s wind for one hour. <b id="east"></b> of the 870 went east. The middle of them all is about 240 metres from the stupa at Bauddha.</p></div>
+<canvas id="map" tabindex="0" role="img" aria-label="Map from above. 870 small kites fan out east from Kathmandu, over Bauddha, Gokarna and Thimi."></canvas><p id="who">Point at a kite to see its year. Press it to fly in that wind.</p></section>
+
+<section class="rain"><h2>Does Indra get the message?</h2><p>People say the kites tell Indra, god of rain, that the fields have had enough. So I checked. Each column is a year. Time runs down it: fifteen days of rain, then the line where Dashain begins, then fifteen days more.</p>
+<canvas id="drops" role="img" aria-label="Rain in 87 autumns, day by day. It thins out below the line where Dashain begins."></canvas>
+<p class="big"><b>In 68 of 87 autumns, it rained less after the kites went up.</b> The monsoon was leaving anyway. It would be rude to mention it.</p></section>
+
+<section class="how"><h2>What is real here</h2><dl>
+<div><dt>The wind and rain</dt><dd>They come from ERA5, a record of past weather that a computer rebuilt from old measurements. It sees Nepal in squares about 25 km wide, so it knows the day’s weather and not the gust in your lane. The wind used is at 100 metres. Rain in a single place can differ a lot.</dd></div>
+<div><dt>The dates</dt><dd>I worked out Dashain’s days for 87 years from the positions of the moon and sun. Of eleven years I could compare, nine match and two are one day out.</dd></div>
+<div><dt>The flying</dt><dd>A fighting kite really is steered this way: a tight line sends it straight, a loose one lets it turn. The cutting is simplified. Here the line that moves faster wins.</dd></div>
+<div><dt>Up is south</dt><dd>You are lying with your head to the south, so east is on your right. The map further down is the usual way up, with north at the top.</dd></div>
+<div><dt>The beliefs</dt><dd><a href="https://kathmandupost.com/art-culture/2021/09/23/rediscovering-the-joy-of-flying-kites">The Kathmandu Post</a> and <a href="https://ecs.com.np/features/combat-in-the-sky-changa-changa-chait">ECS Nepal</a> both write about the message to Indra. They also say the kites guide people who have died. The patterns on these kites are mine.</dd></div>
+<div><dt>For the birds</dt><dd>Real glass line cuts birds, and people. This one does not.</dd></div>
+</dl></section>
+</main>
+<footer><p>Made by Manjila Pandey, 2026. Weather: ERA5 from the Copernicus Climate Change Service, through <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). It contains modified Copernicus information; neither the European Commission nor ECMWF is responsible for this use. Typeface: Modak by Ek Type, and Mukta, under the Open Font License. Written with help from Claude.</p><p><a href="../">More work</a></p></footer>
+<script type="module" src="app.js"></script></body></html>

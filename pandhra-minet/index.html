@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>पन्ध्र मिनेट: Fifteen Minutes</title>
+<meta name="description" content="Nepal's clocks run fifteen minutes ahead of India's. Here is what fifteen minutes looks like, drawn by the shadow of a mountain.">
+<meta property="og:title" content="पन्ध्र मिनेट: Fifteen Minutes"><meta property="og:description" content="Nepal's clocks run fifteen minutes ahead of India's. Here is what that looks like, drawn by the shadow of a mountain."><meta property="og:image" content="https://manjilap.github.io/pandhra-minet/share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#f3f6f6">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head><body>
+<main>
+<section id="top">
+  <div class="side">
+    <a class="me" href="../">Manjila Pandey</a>
+    <h1><span lang="ne">पन्ध्र मिनेट</span> Fifteen Minutes</h1>
+    <div class="clock"><p id="date"></p><p id="time" aria-live="off">3:45</p></div>
+    <p id="say"></p>
+    <div class="set">
+      <label><span>Time of day</span><input id="hour" type="range" min="5" max="19.5" step="0.0166667" value="15.75"></label>
+      <label><span>Time of year</span><input id="day" type="range" min="0" max="364" step="1" value="0"></label>
+      <p class="do"><button id="now">Right now</button><button id="play">Play the day</button></p>
+    </div>
+  </div>
+  <div class="sheet"><canvas id="map" tabindex="0" role="img" aria-label="Gauri Shankar from above. Blue is in shadow, white is in sun, red is the ground the shadow's edge crosses in the next fifteen minutes. Drag sideways to turn the time."></canvas>
+    <div id="line"><span>86°15′ E, the line Nepal’s clock is set to</span></div><div id="peak"><span lang="ne">गौरीशङ्कर</span> Gauri Shankar</div><p id="tip" hidden></p><p id="none" hidden>This drawing needs WebGL, which this browser has switched off.</p></div>
+</section>
+
+<section class="lead"><p>There are no height lines on this map. Every line is where the shadow’s edge stands at a quarter hour. Red is the quarter hour that Nepal keeps for itself.</p>
+<p class="hint">Drag across the mountain to turn the time. Point anywhere to see when the sun arrives there and when it goes.</p></section>
+
+<section class="clocks"><h2>Three clocks in a century</h2>
+<ol><li><b>5:41</b><span>Until 1920, Kathmandu’s noon was simply when the sun stood highest over Kathmandu: 5 hours, 41 minutes and 16 seconds ahead of Greenwich.</span></li>
+<li><b>5:30</b><span>Then Nepal kept India’s time.</span></li>
+<li class="r"><b>5:45</b><span>At midnight on 1 January 1986 the clocks of Nepal went forward fifteen minutes. Only two other places on Earth keep time at a quarter hour like this: New Zealand’s Chatham Islands, and a few roadside towns in Australia.</span></li></ol>
+<p class="miss">The new time belongs to one line on the globe, 86°15′ east, and people say it was drawn through Gauri Shankar. On this sheet the line runs <b>8.5 km west</b> of the summit. The Earth turns that far in twenty-one seconds.</p></section>
+
+<section class="eight"><div class="txt"><h2>Twelve o’clock never stays put</h2><div><p>Hold a level sheet a kilometre below the summit. At exactly twelve, every day for a year, mark where the tip of the mountain’s shadow lands. The marks do not stay on one line. The Earth’s path is a little stretched and its axis leans, so the sun runs late, then early, and the year draws an eight.</p>
+<p id="esay"></p><label><span>Day</span><input id="eday" type="range" min="0" max="364" step="1" value="0"></label></div></div>
+<canvas id="eight" role="img" aria-label="Two long figure eights, one beside the other: the summit's shadow at twelve o'clock on every day of a year, blue by Nepal's clock and red by India's."></canvas>
+<p class="key"><b>Blue</b> is noon by Nepal’s clock. <b>Red</b> is noon by India’s. North is to the left; on a narrow screen, up.</p></section>
+
+<section class="call"><h2>What time is it at home?</h2><p>Each row is a place where Nepalis live and work, under Nepal’s clock. Blue is night there. Red is when both ends of a call are awake, from seven in the morning to ten at night. The line is now.</p>
+<div id="rows"></div></section>
+
+<section class="how"><h2>What is real here</h2><dl>
+<div><dt>The shadow</dt><dd>For each quarter hour of the day you pick, the real position of the sun is worked out and a ray is sent from every 30 metres of ground towards it. If a ridge is in the way, that ground is in shade. The square kilometres are counted the same way, on this sheet of 48 by 36 km.</dd></div>
+<div><dt>The land</dt><dd>Satellite terrain, smoothed a little so that small bumps don’t cover the long edges. It has no trees, snow or clouds, and steep rock is softer than the real thing. A time can be several minutes out on a cliff.</dd></div>
+<div><dt>The history</dt><dd>Sources disagree on some dates. I use <a href="https://www.timeanddate.com/time/change/nepal?year=1986">the recorded change of 1986</a>. <a href="https://nepalitimes.com/15-minutes-of-fame">Nepali Times</a> tells an older story, with a change in 1956. It is also where the Gauri Shankar explanation comes from. I found no government paper that says why.</dd></div>
+<div><dt>86°15′</dt><dd>The Earth turns 15 degrees an hour, so a clock 5 hours 45 minutes ahead of Greenwich fits the sun at 86¼ degrees east. The summit is at 86.34.</dd></div>
+</dl></section>
+</main>
+<footer><p>Made by Manjila Pandey, 2026. Terrain: <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain Tiles</a> on AWS, from SRTM and other open data. Place of the summit: <a href="https://en.wikipedia.org/wiki/Gaurishankar">Wikipedia</a>. Typeface: Anek Devanagari by Ek Type, under the Open Font License. Written with help from Claude.</p><p><a href="../">More work</a></p></footer>
+<script type="module" src="app.js"></script></body></html>
