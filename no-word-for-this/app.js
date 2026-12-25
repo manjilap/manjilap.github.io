@@ -1,10 +1,10 @@
 import { Cloth, COLORS } from './cloth.js';
 // Where the live model is. If your Hugging Face name is different, change it here.
 const MODEL_URL = 'https://huggingface.co/ManJee-1/no-word-for-this/resolve/main', SR = 48000, F = 1920;
-const I = [{ id: 'naumati', en: 'Naumati baja', ne: 'नौमती बाजा', what: 'The nine-piece wedding band: sahanai, horns, cymbals and kettledrums.', who: 'Learned from five rāgs by Sankha Devi Jyamrung Darbar Naumati Panchai Baja, Dhading. Tested on a sixth, and on the band at Maghe Sakranti.' },
-  { id: 'sahanai', en: 'Sahanai', ne: 'सहनाई', what: 'The double-reed pipe that leads the band, here alone.', who: 'Learned from five tunes by Nanda Bahadur Sundas. Tested on two others.' },
-  { id: 'madal', en: 'Madal', ne: 'मादल', what: 'The two-headed hand drum of the hills.', who: 'Learned from Raju Maharjan and Kamal Oli. Tested on a different drummer, Resham Bahadur Thapa Magar.' },
-  { id: 'sarangi', en: 'Sarangi', ne: 'सारंगी', what: 'The bowed fiddle of the Gandharba singers.', who: 'Learned from 48 seconds of Balaram Gandarbha. Tested on another player, in Kalimpong.' }];
+const I = [{ id: 'naumati', en: 'Naumati baja', ne: 'नौमती बाजा', what: 'The nine-piece wedding band: sahanai, horns, cymbals and kettledrums.', who: 'Measured from five rāgs by Sankha Devi Jyamrung Darbar Naumati Panchai Baja, Dhading. Tested on a sixth, and on the band at Maghe Sakranti.' },
+  { id: 'sahanai', en: 'Sahanai', ne: 'सहनाई', what: 'The double-reed pipe that leads the band, here alone.', who: 'Measured from five tunes by Nanda Bahadur Sundas. Tested on two others.' },
+  { id: 'madal', en: 'Madal', ne: 'मादल', what: 'The two-headed hand drum of the hills.', who: 'Measured from Raju Maharjan and Kamal Oli. Tested on a different drummer, Resham Bahadur Thapa Magar.' },
+  { id: 'sarangi', en: 'Sarangi', ne: 'सारंगी', what: 'The bowed fiddle of the Gandharba singers.', who: 'Measured from 48 seconds of Balaram Gandarbha. Tested on another player, in Kalimpong.' }];
 const $ = q => document.querySelector(q), el = (t, p, a = {}) => { const e = Object.assign(document.createElement(t), a); p.append(e); return e; }, say = (t, bad) => { $('#note').textContent = t; $('#note').className = bad ? 'bad' : ''; }, hint = $('#note').textContent;
 const [D, bin] = await Promise.all([fetch('data.json').then(r => r.json()), fetch('take.bin').then(r => r.arrayBuffer())]);
 const S = D.streams.length, N = D.frames, L = D.loop, RD = new Uint8Array(bin, 0, S * N * 4), BD = new Uint8Array(bin, S * N * 4), LOOP_S = N * F / SR;
