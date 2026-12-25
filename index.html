@@ -4,14 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manjila Pandey</title>
-<meta name="description" content="Manjila Pandey, AI engineer working on EEG, signal processing and agentic AI. Maker of No Word For This, an instrument for Nepali music.">
+<meta name="description" content="Manjila Pandey, AI engineer working on EEG, signal processing and agentic AI. Maker of pieces about Nepal: its music, and its mountains.">
 <meta property="og:title" content="Manjila Pandey">
-<meta property="og:description" content="AI engineer working on EEG, signal processing and agentic AI. Maker of No Word For This, an instrument for Nepali music.">
+<meta property="og:description" content="AI engineer working on EEG, signal processing and agentic AI. Maker of pieces about Nepal: its music, and its mountains.">
 <meta property="og:image" content="https://manjilap.github.io/share.jpg">
 <meta property="og:url" content="https://manjilap.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <style>
   @font-face { font-family: Rozha; src: url(no-word-for-this/fonts/rozha-one-latin-400.woff2); font-display: swap; }
+  @font-face { font-family: Rozha; src: url(no-word-for-this/fonts/rozha-one-devanagari-400.woff2); unicode-range: U+0900-097F, U+200C-200D; font-display: swap; }
   @font-face { font-family: Mukta; src: url(no-word-for-this/fonts/mukta-latin-400.woff2); font-display: swap; }
   @font-face { font-family: Mukta; font-weight: 600; src: url(no-word-for-this/fonts/mukta-latin-600.woff2); font-display: swap; }
   :root { color-scheme: light dark; --bg: #fff; --ink: #16130f; --soft: #5a554e; --line: #d9d6d0; --warp: #c9c4ba; --focus: #2b3fae; }
@@ -32,8 +33,10 @@
   nav a { padding: 8px 0; }
 
   /* A piece: the sound as a line, hanging into the cloth it weaves */
-  .piece { display: block; text-decoration: none; margin-top: clamp(8px, 1.5vw, 20px); }
-  .piece canvas { display: block; width: 100%; }
+  .piece { display: block; text-decoration: none; margin-top: clamp(16px, 2.4vw, 32px); }
+  .piece canvas, .piece img { display: block; width: 100%; }
+  .piece img { height: clamp(220px, 26vw, 460px); object-fit: cover; object-position: 62% 70%; }
+  .piece h2 small { display: block; font-size: .5em; margin-top: 4px; }
   .line { height: clamp(84px, 9vw, 140px); }
   .cloth { background: #efece4; height: 30vw; }
   .cap { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px 40px; align-items: center; padding-block: 24px; }
@@ -80,6 +83,14 @@
 <main>
 
 <!-- ===== PIECES. For the next one, copy the short example below this block and put the newest piece first. ===== -->
+<a class="piece" href="himal-dekhiyo/">
+  <img src="himal-dekhiyo/strip.jpg" width="2400" height="620" alt="The Himalaya seen from Kathmandu. On the left, brown haze hides everything. To the right the air clears and snow peaks appear.">
+  <div class="cap wrap">
+    <h2><span lang="ne">हिमाल देखियो</span> <small>The Mountains Came Out</small></h2>
+    <p>The Himalaya from Pulchowk, seen through the air of every day since 2017. Clear the haze and watch the mountains return.</p>
+    <span class="go">Look out</span>
+  </div>
+</a>
 <a class="piece" href="no-word-for-this/">
   <canvas class="line" aria-hidden="true"></canvas>
   <canvas class="cloth" role="img" aria-label="A striped cloth in red, orange, green and blue, woven from music."></canvas>

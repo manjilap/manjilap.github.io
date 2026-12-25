@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>हिमाल देखियो: The Mountains Came Out</title>
+<meta name="description" content="The Himalaya as seen from Pulchowk, Kathmandu, through the air measured on 2,369 days since 2017.">
+<meta property="og:title" content="हिमाल देखियो: The Mountains Came Out">
+<meta property="og:description" content="The Himalaya as seen from Pulchowk, Kathmandu, through the air measured on 2,369 days since 2017.">
+<meta property="og:image" content="https://manjilap.github.io/himal-dekhiyo/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css"></head><body>
+<section id="view" aria-label="The view from Pulchowk">
+  <canvas id="sky" tabindex="0" role="img" aria-label="The Himalaya from Pulchowk, Kathmandu"></canvas>
+  <div id="names" aria-hidden="true"></div>
+  <header>
+    <p class="by"><a href="../">Manjila Pandey</a></p>
+    <h1><span lang="ne">हिमाल देखियो</span> <small>The Mountains Came Out</small></h1>
+    <p class="lead">On a clear day in Kathmandu you can see the Himalaya. This is the real skyline from Pulchowk, seen through the air that was measured on 2,369 days since 2017.</p>
+  </header>
+</section>
+<main>
+<section class="wrap desk">
+  <div class="now" role="status"><h2 id="when"></h2><p id="what"></p></div>
+  <div class="bar"><button id="play" class="main">Play the days</button><button id="live">Right now</button><button data-day="2022-10-17">A clear day</button><button data-day="2020-05-10">10 May 2020</button><button data-day="2021-03-27">The worst day</button></div>
+  <div class="knobs">
+    <label for="hour"><b>Time of day</b> <output id="hourOut"></output><input id="hour" type="range" min="0" max="10" step="1"></label>
+    <label for="clean"><b>Clear the air</b> <output id="cleanOut"></output><input id="clean" type="range" min="0" max="90" step="5" value="0"></label>
+  </div>
+</section>
+<section class="wrap">
+  <h2 id="sum"></h2>
+  <canvas id="years" tabindex="0" role="slider" aria-label="Every day since March 2017. Use the arrow keys to move by a day or a week." aria-valuemin="0"></canvas>
+  <ul class="key"><li class="k-white">White: how clearly the mountains showed at the best hour</li><li class="k-blue">Blue to brown: how much haze was in the air</li><li class="k-grey">Grey: cloud covered them all day</li><li class="k-gap">Gap: no reading</li></ul>
+</section>
+<section class="wrap how">
+  <h2>How I know, and how far to trust it</h2>
+  <div class="cols">
+    <p><b>Nobody wrote down these views.</b> The airport’s weather observers record how far they can see, but only up to 10 km, and these mountains are 67 to 105 km away. So every view here is calculated.</p>
+    <p><b>The skyline is measured ground.</b> A line of sight goes out from a roof at Pulchowk in 6,400 directions over satellite terrain, allowing for the Earth’s curve. Everest is not drawn: from this spot it stands almost exactly behind nearer ridges, too close to call.</p>
+    <p><b>The air is measured too.</b> The US Embassy in Kathmandu recorded fine dust (PM2.5) every hour. Dust and humidity set how much haze lies along the line of sight. A mountain counts as out when at least 2% of its contrast gets through and the sky there is mostly open.</p>
+    <p><b>It agrees with people who looked.</b> In years it had not been fitted to, the haze matched the airport’s reports on whether they could see 5.5 km in 88% of hours. And on 10 May 2020, when <a href="https://amp.cbc.ca/radio/asithappens/as-it-happens-friday-edition-1.5580594/mount-everest-emerges-as-pandemic-lifts-veil-of-smog-from-kathmandu-valley-1.5580607">Abhushan Gautam photographed Everest from Chobhar</a>, it says the mountains came out.</p>
+    <p><b>The totals are not exact.</b> <span id="range"></span> Cloud comes from a weather model, not from watching the sky, and it is weakest over high mountains.</p>
+    <p><b>There are gaps.</b> Days with too few readings are left empty, including most of March to July 2025 and everything after June 2026. “Right now” uses a computer estimate of the air instead of the embassy’s monitor, so it is rougher.</p>
+  </div>
+</section>
+</main>
+<footer class="wrap">
+  <h2>Credits</h2>
+  <p>Air: US Embassy Kathmandu monitor, US Department of State and EPA AirNow, through the <a href="https://openaq.org/">OpenAQ</a> archive. These readings are not fully verified. Weather and the live estimate: ERA5 and CAMS, through <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0). Contains modified Copernicus Climate Change Service and Copernicus Atmosphere Monitoring Service information. Neither the European Commission nor ECMWF is responsible for any use made of it.</p>
+  <p>Airport reports: Tribhuvan International Airport, through the <a href="https://mesonet.agron.iastate.edu/">Iowa Environmental Mesonet</a>. Peak positions: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Terrain: SRTM and GMTED2010, courtesy of the US Geological Survey, through <a href="https://github.com/tilezen/joerd">Mapzen terrain tiles</a>. Type: Rozha One and Mukta (SIL OFL). Mountain colours, snow and cloud shapes are drawn, not photographed.</p>
+</footer>
+<script type="module" src="app.js"></script></body></html>
