@@ -69,16 +69,10 @@
   .half { height: clamp(330px, 50vw, 84vh); overflow: hidden; border-bottom: 5px solid #8e1518; } .half img { display: block; width: min(92vw, 1500px); height: auto; margin: clamp(18px, 2.4vw, 40px) auto 0; }
   .cheena .cap { align-items: end; } .cheena h2 { font: 400 clamp(84px, 11vw, 180px)/1.16 Tiro, serif; color: #a81a16; margin-bottom: -.06em; } .cheena h2 small { display: block; font-size: max(.24em, 25px); line-height: 1.1; color: #1c130f; } .cheena .cap > div { max-width: 34rem; padding-bottom: 10px; } .cheena .go { display: inline-block; margin-top: 12px; }
 
-  /* Recognition: the loudest thing after the work */
-  main > section.won { display: block; background: #b3102a; color: #fff6ea; --focus: #fff; padding-block: clamp(44px, 5.4vw, 92px) clamp(48px, 6vw, 104px); }
-  .won > h2 { font-size: clamp(56px, 11.4vw, 200px); line-height: .9; margin: 0 0 clamp(24px, 3.4vw, 60px) -.03em; }
-  .prize { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr); gap: 6px 5vw; border-top: 2px solid #fff6ea; padding-block: clamp(18px, 1.9vw, 34px) clamp(22px, 2.4vw, 42px); }
-  .prize h3 { font: 400 clamp(30px, 3.7vw, 62px)/1.06 Rozha, Georgia, serif; } .prize > p:last-child { grid-column: 1; max-width: 44ch; font-size: 19px; }
-  .fig { grid-row: 1 / 3; grid-column: 2; display: flex; align-items: baseline; gap: 18px; font: 400 clamp(76px, 10vw, 172px)/.84 Rozha, Georgia, serif; } .fig small { font: 400 20px/1.35 Mukta, sans-serif; max-width: 13em; }
-
   /* Record */
   section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 24px 5vw; padding-block: clamp(34px, 5vw, 76px); }
-  .won + section { padding-top: clamp(56px, 8vw, 120px); }
+  .won { padding-top: clamp(56px, 8vw, 120px); }
+  .won h3 { font: 400 clamp(26px, 2.5vw, 38px)/1.15 Rozha, Georgia, serif; }
   section > h2 { font-size: clamp(32px, 4.2vw, 64px); line-height: 1; }
   .list { display: grid; gap: 30px; }
   h3 { font: 600 20px/1.35 Mukta, system-ui, sans-serif; }
@@ -88,8 +82,8 @@
   footer { padding-block: 24px 48px; color: var(--soft); }
 
   @media (max-width: 820px) {
-    header, section, .minet, .prize { grid-template-columns: minmax(0, 1fr); }
-    .minet img { min-height: 0; height: 84vw; } .now b { font-size: 41vw; } .fig { grid-row: auto; grid-column: 1; margin-block: 10px 6px; }
+    header, section, .minet { grid-template-columns: minmax(0, 1fr); }
+    .minet img { min-height: 0; height: 84vw; } .now b { font-size: 41vw; }
     .half { height: 76vw; } .half img { width: 128vw; margin-left: -14vw; } .kites img { object-position: 58% 50%; height: 116vw; } .kites h2 { left: 34px; }
   }
 </style>
@@ -162,15 +156,15 @@
 
 <section class="won wrap">
   <h2>Recognition</h2>
-  <div class="prize">
-    <h3>Hult Prize, Nepal national winner</h3>
-    <p class="fig"><small>Top</small>22 <small>of 15,000+ teams, as global semi-finalist</small></p>
-    <p>2025, with Vayudrishti. Global semi-final in London. Featured in a <a href="https://www.unesco.org/en/articles/young-nepali-innovators-are-changing-technology-save-nepals-languages">UNESCO article</a>.</p>
-  </div>
-  <div class="prize">
-    <h3>Women@Dior mentee, Dior and UNESCO</h3>
-    <p class="fig"><small>Top</small>2.5% <small>of 12,000+ applicants</small></p>
-    <p>2026.</p>
+  <div class="list">
+    <div>
+      <h3>Hult Prize, Nepal national winner</h3>
+      <p>2025, with Vayudrishti. Global semi-finalist in London, top 22 of 15,000+ teams. Featured in a <a href="https://www.unesco.org/en/articles/young-nepali-innovators-are-changing-technology-save-nepals-languages">UNESCO article</a>.</p>
+    </div>
+    <div>
+      <h3>Women@Dior mentee, Dior and UNESCO</h3>
+      <p>2026. Top 2.5% of 12,000+ applicants.</p>
+    </div>
   </div>
 </section>
 
