@@ -17,8 +17,8 @@
   @font-face { font-family: Mukta; font-weight: 600; src: url(no-word-for-this/fonts/mukta-latin-600.woff2); font-display: swap; }
   @font-face { font-family: Anek; src: url(pandhra-minet/fonts/anek-latin.woff2); font-weight: 100 800; font-stretch: 75% 125%; font-display: swap; }
   @font-face { font-family: Anek; src: url(pandhra-minet/fonts/anek-devanagari.woff2); font-weight: 100 800; font-stretch: 75% 125%; unicode-range: U+0900-097F, U+200C-200D; font-display: swap; }
-  @font-face { font-family: Modak; src: url(changa-chet/fonts/modak-latin.woff2); font-display: swap; }
-  @font-face { font-family: Modak; src: url(changa-chet/fonts/modak-devanagari.woff2); unicode-range: U+0900-097F, U+200C-200D; font-display: swap; }
+  @font-face { font-family: Title; src: url(changa-chet/fonts/title-latin.woff2); font-display: swap; }
+  @font-face { font-family: Title; src: url(changa-chet/fonts/title-devanagari.woff2); unicode-range: U+0900-097F, U+200C-200D; font-display: swap; }
   @font-face { font-family: Tiro; src: url(cheena/fonts/tiro-latin.woff2); font-display: swap; }
   @font-face { font-family: Tiro; src: url(cheena/fonts/tiro-devanagari.woff2); unicode-range: U+0900-097F, U+200C-200D; font-display: swap; }
   :root { color-scheme: light dark; --bg: #fff; --ink: #16130f; --soft: #5a554e; --line: #d9d6d0; --warp: #c9c4ba; --focus: #2b3fae; }
@@ -66,7 +66,7 @@
   .now { margin-block: auto; padding-block: 18px; font-weight: 700; } .now b { display: block; font-weight: 800; font-stretch: 75%; font-size: clamp(120px, 17vw, 300px); line-height: .8; letter-spacing: -.035em; margin: 0 0 .1em -.03em; font-variant-numeric: tabular-nums; }
   .kites { background: #062a7a; color: #fff; --focus: #ffc60a; --btn: #ffc60a; --on: #062a7a; --btn2: #fff; --on2: #062a7a; }
   .kites img { display: block; width: 100%; height: clamp(440px, 50vw, 86vh); object-fit: cover; object-position: 60% 50%; }
-  .kites h2 { position: absolute; left: max(9vw, 40px); top: clamp(48px, 5.4vw, 92px); font: 400 clamp(64px, 11vw, 190px)/.94 Modak, sans-serif; } .kites h2 small { display: block; font: 600 max(.27em, 24px)/1.1 Mukta, system-ui, sans-serif; letter-spacing: -.015em; margin-top: .2em; color: #ffc60a; }
+  .kites h2 { position: absolute; left: max(9vw, 40px); top: clamp(48px, 5.4vw, 92px); font: 400 clamp(64px, 11vw, 190px)/.94 Title, sans-serif; } .kites h2 small { display: block; font: 600 max(.27em, 24px)/1.1 Mukta, system-ui, sans-serif; letter-spacing: -.015em; margin-top: .2em; color: #ffc60a; }
   .cheena { background: #f2c04a; color: #1c130f; --focus: #14234f; --btn: #a81a16; --on: #fff8e6; --btn2: #14234f; --on2: #fff8e6; font-family: Tiro, Georgia, serif; border-bottom: 14px solid #8e1518; }
   .half { height: clamp(330px, 50vw, 84vh); overflow: hidden; border-bottom: 5px solid #8e1518; } .half img { display: block; width: min(92vw, 1500px); height: auto; margin: clamp(18px, 2.4vw, 40px) auto 0; }
   .cheena .cap { align-items: end; } .cheena h2 { font: 400 clamp(84px, 11vw, 180px)/1.16 Tiro, serif; color: #a81a16; margin-bottom: -.06em; } .cheena h2 small { display: block; font-size: max(.24em, 25px); line-height: 1.1; color: #1c130f; } .cheena .cap > div { max-width: 34rem; padding-bottom: 10px; } .cheena .go { margin-top: 18px; }

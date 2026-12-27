@@ -1,11 +1,11 @@
-@font-face{font-family:Modak;src:url(fonts/modak-latin.woff2);font-display:swap}
-@font-face{font-family:Modak;src:url(fonts/modak-devanagari.woff2);unicode-range:U+0900-097F,U+200C-200D;font-display:swap}
+@font-face{font-family:Title;src:url(fonts/title-latin.woff2);font-display:swap}
+@font-face{font-family:Title;src:url(fonts/title-devanagari.woff2);unicode-range:U+0900-097F,U+200C-200D;font-display:swap}
 @font-face{font-family:Mukta;src:url(../no-word-for-this/fonts/mukta-latin-400.woff2);font-display:swap}
 @font-face{font-family:Mukta;font-weight:600;src:url(../no-word-for-this/fonts/mukta-latin-600.woff2);font-display:swap}
 @font-face{font-family:Mukta;font-weight:600;src:url(../no-word-for-this/fonts/mukta-devanagari-600.woff2);unicode-range:U+0900-097F,U+200C-200D;font-display:swap}
 :root{color-scheme:light;--sky:#0b4fc4;--deep:#062a7a;--pink:#ee0a72;--sun:#ffc60a;--milk:#fff6e4;--edge:max(4.6vw,22px)}
 *{box-sizing:border-box;min-width:0;margin:0}html{-webkit-text-size-adjust:100%}body{background:var(--milk);color:var(--deep);font:19px/1.5 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
-h1,#shout{font-family:Modak,"Noto Sans Devanagari",system-ui,sans-serif;font-weight:400}h1 small,h2,dt,.big b{font-family:Mukta,"Noto Sans Devanagari",system-ui,sans-serif;font-weight:600;letter-spacing:-.015em}h2{font-size:clamp(38px,5.4vw,92px);line-height:1.04;text-wrap:balance}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}b{font-weight:600}
+h1,#shout{font-family:Title,"Noto Sans Devanagari",system-ui,sans-serif;font-weight:400}h1 small,h2,dt,.big b{font-family:Mukta,"Noto Sans Devanagari",system-ui,sans-serif;font-weight:600;letter-spacing:-.015em}h2{font-size:clamp(38px,5.4vw,92px);line-height:1.04;text-wrap:balance}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}b{font-weight:600}
 button{font:600 19px/1.1 Mukta,system-ui,sans-serif;color:#fff;background:var(--deep);border:2px solid #fff;border-radius:4px;padding:4px 20px;min-height:48px;cursor:pointer;white-space:nowrap;touch-action:manipulation;transition:background-color .15s,color .15s}#new{background:var(--sun);border-color:var(--sun);color:var(--deep)}button:hover,#new:hover{background:#fff;border-color:#fff;color:var(--deep)}button:active{transform:translateY(2px)}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:4px}canvas:focus-visible{outline:4px solid var(--sun);outline-offset:-4px}
 #fly{position:relative;height:100vh;height:100svh;min-height:620px;max-height:1200px;overflow:hidden;background:var(--sky);color:#fff}#air{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}#air:active{cursor:grabbing}
